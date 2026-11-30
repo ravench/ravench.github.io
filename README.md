@@ -9,6 +9,8 @@ Each page holds all its app's languages (de, en, fr, it; Kaliberfinder's and Kal
 - `schiesstagebuch/privacy.html` — Privacy Policy URL
 - `kaliberkatalog/` — Support URL (Google Play)
 - `kaliberkatalog/privacy.html` — Privacy Policy URL (Google Play)
+- `drum-delay/` — Support URL (de, en only)
+- `drum-delay/privacy.html` — Privacy Policy URL (de, en only)
 
 Contact address: appsupport@giotta.ch.
 Custom domain later: add a `CNAME` file (e.g. `apps.giotta.ch`) and the DNS record GitHub Pages asks for.
